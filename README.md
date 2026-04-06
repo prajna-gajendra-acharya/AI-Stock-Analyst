@@ -1,6 +1,7 @@
 # AI Stock Analyst
 
 A professional equity research terminal that combines real-time financial data from Yahoo Finance with AI-powered analysis from Claude to generate institutional-grade stock research reports.
+
 https://real-time-stock-analyst.streamlit.app/
 ## Overview
 
