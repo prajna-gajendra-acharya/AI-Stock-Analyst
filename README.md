@@ -1,7 +1,7 @@
 # AI Stock Analyst
 
 A professional equity research terminal that combines real-time financial data from Yahoo Finance with AI-powered analysis from Claude to generate institutional-grade stock research reports.
-
+https://real-time-stock-analyst.streamlit.app/
 ## Overview
 
 AI Stock Analyst is a Streamlit web application that lets you enter any stock ticker and receive a comprehensive equity research report. It fetches live market data, displays key financial metrics and an interactive price chart, then uses Claude Opus to stream a structured research report covering investment thesis, risk factors, news catalysts, relative valuation, and an analyst verdict.
