@@ -716,7 +716,7 @@ Using your knowledge of the {d['sector']} sector, identify 2–3 direct peers. C
 
 
 def stream_report(prompt: str, placeholder) -> str:
-    api_key = os.getenv("ANTHROPIC_API_KEY")
+    api_key = st.secrets.get("ANTHROPIC_API_KEY") or os.getenv("ANTHROPIC_API_KEY")
     if not api_key:
         st.error("ANTHROPIC_API_KEY not found. Add it to your .env file.")
         return ""
